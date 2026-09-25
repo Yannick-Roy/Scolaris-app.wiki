@@ -25,7 +25,7 @@ La recherche vise à comprendre le contexte physique, émotionnel et logistique 
 
 | Cadran | Observations & Verbatims |
 | :--- | :--- |
-| **Dit** | *« Je veux savoir dasn combien de temps le bus arrive pour dire au enfants qu'il est temps d'y aller. »*<br>*« Retrouver l'email du secrétariat et rédiger un message d'Absence le matin prend beaucoup trop de temps en plus de tout ce que j'ai d'autre à préparer, c'est fastidieux. »* |
+| **Dit** | *« Je veux savoir dans combien de temps le bus arrive pour dire au enfants qu'il est temps d'y aller. »*<br>*« Retrouver l'email du secrétariat et rédiger un message d'Absence le matin prend beaucoup trop de temps en plus de tout ce que j'ai d'autre à préparer, c'est fastidieux. »* |
 | **Pense** | *Espère que l'école est prévenue à temps pour éviter un appel d'assiduité.<br>S'inquiète de la sécurité des données personnelles de ses enfants sur Internet.* |
 | **Fait** | *Consulte l'application de transport au réveil.<br>Configure l'application une fois en début d'année avec les coordonnées des profs et du secrétariat.* |
 | **Ressent** | *Stressé par la course contre la montre du matin.<br>Rassuré lorsqu'il a une confirmation claire de l'heure du bus.* |
@@ -33,7 +33,7 @@ La recherche vise à comprendre le contexte physique, émotionnel et logistique 
 ### 📖 User Story
 > **En tant que** parent occupé, **je veux** recevoir les alerte de bus et préparer les avis d'absence en 1 clic **afin de** sécuriser le trajet de mon enfant et gagner du temps le matin.
 
-### 🎯 Problem Statement (5 Ws)
+### Problem Statement (5 Ws)
 * **Qui** : Antony, parent de deux enfants, un en élémenaire et un au secondaire.
 * **Quoi** : A besoin d'un outil rapide et fiable pour suivre le bus et contacter l'école.
 * **Où** : À la maison ou en déplacement le matin entre 6 h 30 et 8 h 30.
@@ -62,7 +62,7 @@ La recherche vise à comprendre le contexte physique, émotionnel et logistique 
 ### 📖 User Story
 > **En tant qu'** élève au secondaire, **je veux** consulter mon prochain bus et mon horaire du jour d'un seul coup d'œil **afin de** préparer mon sac et me rendre en classe sans stress.
 
-### 🎯 Problem Statement (5 Ws)
+### Problem Statement (5 Ws)
 * **Qui** : Henri, élève de 13 ans.
 * **Quoi** : A besoin de connaître instantanément son prochain bus et son premier cours.
 * **Où** : Dans sa chambre ou au coin de la rue à l'arrêt de bus.
@@ -71,7 +71,7 @@ La recherche vise à comprendre le contexte physique, émotionnel et logistique 
 
 
 
-## ♿ Prise en compte de l'Accessibilité & Handicaps Situationnels
+## Prise en compte de l'Accessibilité & Handicaps Situationnels
 
 Conformément aux principes de conception universelle (W3C / Inclusive Design) :
 1. **Handicap situationnel (Le rush du matin)** : Utilisation d'une seule main possible, boutons de grande taille (*pills*), lisibilité forte sous la lumière du soleil à l'arrêt de bus.
