@@ -33,9 +33,9 @@ Ce dépôt documente l'ensemble de la démarche de conception **UX (Design Think
 
 | Phase | Statut | Livrables |
 | :--- | :---: | :--- |
-| **1. Recherche UX & Empathie** | ✅ Terminé | Personas, Cartes d'empathie, User Stories |
-| **2. Spécifications & Architecture** | ⏳ En cours | Cahier des charges, Schémas de données |
-| **3. Prototypage React Native** | 📅 À venir | Application mobile iOS / Android |
-| **4. Lancement Bêta (Année 1)** | 📅 À venir | Publication Stores & Tests utilisateurs |
+| **1. Recherche UX & Empathie** | Terminé | Personas, Cartes d'empathie, User Stories |
+| **2. Spécifications & Architecture** | En cours | Cahier des charges, Schémas de données |
+| **3. Prototypage React Native** | À venir | Application mobile iOS / Android |
+| **4. Lancement Bêta (Année 1)** | À venir | Publication Stores & Tests utilisateurs |
 
 ---
