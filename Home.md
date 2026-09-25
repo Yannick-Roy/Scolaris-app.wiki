@@ -29,7 +29,7 @@ Ce dépôt documente l'ensemble de la démarche de conception **UX (Design Think
 
 ---
 
-## 📊 Statut du Projet
+## Statut du Projet
 
 | Phase | Statut | Livrables |
 | :--- | :---: | :--- |
