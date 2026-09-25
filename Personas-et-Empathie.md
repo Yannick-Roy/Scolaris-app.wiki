@@ -30,7 +30,7 @@ La recherche vise à comprendre le contexte physique, émotionnel et logistique 
 | **Fait** | *Consulte l'application de transport au réveil.<br>Configure l'application une fois en début d'année avec les coordonnées des profs et du secrétariat.* |
 | **Ressent** | *Stressé par la course contre la montre du matin.<br>Rassuré lorsqu'il a une confirmation claire de l'heure du bus.* |
 
-### 📖 User Story
+### User Story
 > **En tant que** parent occupé, **je veux** recevoir les alerte de bus et préparer les avis d'absence en 1 clic **afin de** sécuriser le trajet de mon enfant et gagner du temps le matin.
 
 ### Problem Statement (5 Ws)
@@ -59,7 +59,7 @@ La recherche vise à comprendre le contexte physique, émotionnel et logistique 
 | **Fait** | *Regarde son téléphone rapidement avant d'ouvrir la porte de la maison.<br>Scanne le QR Code généré par son parent pour configurer son app sans rien saisir.* |
 | **Ressent** | *Légèrement anxieux à l'idée de rater le bus le matin.<br>Incertain face aux changements de cycle après une journée pédagogique.* |
 
-### 📖 User Story
+### User Story
 > **En tant qu'** élève au secondaire, **je veux** consulter mon prochain bus et mon horaire du jour d'un seul coup d'œil **afin de** préparer mon sac et me rendre en classe sans stress.
 
 ### Problem Statement (5 Ws)
